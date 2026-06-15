@@ -1,3 +1,15 @@
 spring:
   application:
     name: TinyTrail-sb
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/tinytraildb
+    username: root
+    password: Aaryaman0807
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
